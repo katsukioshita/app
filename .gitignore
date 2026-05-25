@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+npm-debug.log*
+
+# Local runtime data. Do not publish real boards/share tokens to Git.
+data/*.json
+
